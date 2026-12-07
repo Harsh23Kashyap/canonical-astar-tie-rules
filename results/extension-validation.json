@@ -1,0 +1,252 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension-eval/rows.jsonl": "8336a266446602ba469acee7508fb915d7d98a7fb1d30ed96187cc6ac8e39300",
+  "results/extension-eval/analysis.json": "8322287cb453c53c0ce62366898740123885322fda4244cd75b0c19aa73b6589"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count = 300 problems x 2 ties x 3 algorithms",
+   "ok": true,
+   "detail": "1800 rows"
+  },
+  {
+   "name": "no duplicate (id, tie, algo)",
+   "ok": true,
+   "detail": "1800 unique of 1800"
+  },
+  {
+   "name": "row order follows the cohort draw order",
+   "ok": true,
+   "detail": "first mismatch at None"
+  },
+  {
+   "name": "membership equals the redrawn seed-174002 cohort",
+   "ok": true,
+   "detail": "300 of 300 match"
+  },
+  {
+   "name": "map, bucket, optimal match the scenario file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "counters are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "expansions_below_cstar <= expansions on every row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "high_g: ratio matches analysis.json to 1e-12",
+   "ok": true,
+   "detail": "recomputed 1.0037872016296556, reported 1.0037872016296556"
+  },
+  {
+   "name": "high_g: clustered SE matches to 1e-12",
+   "ok": true,
+   "detail": "recomputed 0.0010539381896437026, reported 0.0010539381896437028"
+  },
+  {
+   "name": "high_g: CI (z = 1.96) matches to 1e-12",
+   "ok": true,
+   "detail": "recomputed [1.001721482777954, 1.0058529204813573], reported [1.001721482777954, 1.0058529204813573]"
+  },
+  {
+   "name": "high_g: decision matches",
+   "ok": true,
+   "detail": "equivalent vs equivalent"
+  },
+  {
+   "name": "high_g: n_problems matches",
+   "ok": true,
+   "detail": "300 vs 300"
+  },
+  {
+   "name": "high_g: n_maps matches",
+   "ok": true,
+   "detail": "99 vs 99"
+  },
+  {
+   "name": "high_g: mechanism_below_cstar_equal matches",
+   "ok": true,
+   "detail": "300 vs 300"
+  },
+  {
+   "name": "high_g: costs_optimal matches",
+   "ok": true,
+   "detail": "900 vs 900"
+  },
+  {
+   "name": "high_g: every cost equals the scenario optimal (900 of 900)",
+   "ok": true,
+   "detail": "900 of 900"
+  },
+  {
+   "name": "low_g: ratio matches analysis.json to 1e-12",
+   "ok": true,
+   "detail": "recomputed 1.00254872417419, reported 1.00254872417419"
+  },
+  {
+   "name": "low_g: clustered SE matches to 1e-12",
+   "ok": true,
+   "detail": "recomputed 0.000886489280235551, reported 0.000886489280235551"
+  },
+  {
+   "name": "low_g: CI (z = 1.96) matches to 1e-12",
+   "ok": true,
+   "detail": "recomputed [1.0008112051849283, 1.0042862431634516], reported [1.0008112051849283, 1.0042862431634516]"
+  },
+  {
+   "name": "low_g: decision matches",
+   "ok": true,
+   "detail": "equivalent vs equivalent"
+  },
+  {
+   "name": "low_g: n_problems matches",
+   "ok": true,
+   "detail": "300 vs 300"
+  },
+  {
+   "name": "low_g: n_maps matches",
+   "ok": true,
+   "detail": "99 vs 99"
+  },
+  {
+   "name": "low_g: mechanism_below_cstar_equal matches",
+   "ok": true,
+   "detail": "300 vs 300"
+  },
+  {
+   "name": "low_g: costs_optimal matches",
+   "ok": true,
+   "detail": "900 vs 900"
+  },
+  {
+   "name": "low_g: every cost equals the scenario optimal (900 of 900)",
+   "ok": true,
+   "detail": "900 of 900"
+  },
+  {
+   "name": "scenario set has 155,620 problems on 156 maps",
+   "ok": true,
+   "detail": "155620 problems, 156 maps"
+  },
+  {
+   "name": "cohort disjoint from the development slice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sealed files unchanged (results/freeze.json)",
+   "ok": true,
+   "detail": "11 files match"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two problems",
+   "rejected": true,
+   "failed_checks": [
+    "row order follows the cohort draw order"
+   ]
+  },
+  {
+   "name": "score change: one CA* expansion +1",
+   "rejected": true,
+   "failed_checks": [
+    "low_g: ratio matches analysis.json to 1e-12",
+    "low_g: clustered SE matches to 1e-12",
+    "low_g: CI (z = 1.96) matches to 1e-12"
+   ]
+  },
+  {
+   "name": "membership change: one problem replaced",
+   "rejected": true,
+   "failed_checks": [
+    "row order follows the cohort draw order",
+    "membership equals the redrawn seed-174002 cohort",
+    "map, bucket, optimal match the scenario file",
+    "high_g: ratio matches analysis.json to 1e-12"
+   ]
+  },
+  {
+   "name": "label flip: astar and castar swapped on one problem",
+   "rejected": true,
+   "failed_checks": [
+    "high_g: ratio matches analysis.json to 1e-12",
+    "high_g: clustered SE matches to 1e-12",
+    "high_g: CI (z = 1.96) matches to 1e-12"
+   ]
+  },
+  {
+   "name": "label flip: tie rule relabelled on one problem",
+   "rejected": true,
+   "failed_checks": [
+    "no duplicate (id, tie, algo)",
+    "row order follows the cohort draw order",
+    "high_g: ratio matches analysis.json to 1e-12",
+    "high_g: clustered SE matches to 1e-12"
+   ]
+  },
+  {
+   "name": "drop one row",
+   "rejected": true,
+   "failed_checks": [
+    "row count = 300 problems x 2 ties x 3 algorithms",
+    "row order follows the cohort draw order",
+    "low_g: ratio matches analysis.json to 1e-12",
+    "low_g: clustered SE matches to 1e-12"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 1.00254872417419,
+  "primary_ci95": [
+   1.0008112051849283,
+   1.0042862431634516
+  ],
+  "by_tie": {
+   "high_g": {
+    "ratio": 1.0037872016296556,
+    "se": 0.0010539381896437026,
+    "ci95": [
+     1.001721482777954,
+     1.0058529204813573
+    ],
+    "ci95_exact_quantile": [
+     1.0017215207360226,
+     1.0058528825232886
+    ],
+    "decision_exact_quantile": "equivalent",
+    "n_maps": 99,
+    "decision": "equivalent",
+    "n_problems": 300,
+    "mechanism_below_cstar_equal": 300,
+    "costs_optimal": 900
+   },
+   "low_g": {
+    "ratio": 1.00254872417419,
+    "se": 0.000886489280235551,
+    "ci95": [
+     1.0008112051849283,
+     1.0042862431634516
+    ],
+    "ci95_exact_quantile": [
+     1.0008112371122475,
+     1.0042862112361324
+    ],
+    "decision_exact_quantile": "equivalent",
+    "n_maps": 99,
+    "decision": "equivalent",
+    "n_problems": 300,
+    "mechanism_below_cstar_equal": 300,
+    "costs_optimal": 900
+   }
+  }
+ }
+}

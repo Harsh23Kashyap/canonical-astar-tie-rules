@@ -1,0 +1,14 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/launch.py --cohort eval --size 300 --ties high_g,low_g --out results/extension-eval; then environment/.venv/bin/python scripts/analyze.py results/extension-eval",
+ "started": "2026-12-02T08:19:09+0530",
+ "finished": "2026-12-02T08:19:50+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-eval/rows.jsonl",
+  "results/extension-eval/progress.jsonl",
+  "results/extension-eval/receipt.json.gz",
+  "results/extension-eval/analysis.json"
+ ],
+ "receipts": 1
+}

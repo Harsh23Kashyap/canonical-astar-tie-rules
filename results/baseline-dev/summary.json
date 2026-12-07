@@ -1,0 +1,92 @@
+{
+ "baseline_high_g": {
+  "n_problems": 300,
+  "means": {
+   "astar": {
+    "expansions": 13918.95,
+    "generations": 104305.91666666667,
+    "open_at_end": 295.8233333333333
+   },
+   "castar": {
+    "expansions": 13956.66,
+    "generations": 14331.123333333333,
+    "open_at_end": 118.91
+   },
+   "jps": {
+    "expansions": 460.1,
+    "generations": 42394.05,
+    "open_at_end": 24.04
+   }
+  },
+  "ratios": {
+   "castar_astar_exp": 1.002709256086127,
+   "castar_astar_gen": 0.1373951142113223,
+   "jps_astar_exp": 0.033055654341742735,
+   "jps_astar_gen": 0.40643955160741124
+  },
+  "checks": {
+   "costs_optimal": true,
+   "ordering": true,
+   "castar_astar_exp": true,
+   "castar_astar_gen": true,
+   "jps_astar_exp": true,
+   "jps_astar_gen": true
+  },
+  "pass": true
+ },
+ "low_g": {
+  "n_problems": 300,
+  "means": {
+   "astar": {
+    "expansions": 14041.23,
+    "generations": 105261.67333333334,
+    "open_at_end": 293.87333333333333
+   },
+   "castar": {
+    "expansions": 14054.646666666667,
+    "generations": 14452.73,
+    "open_at_end": 119.46666666666667
+   },
+   "jps": {
+    "expansions": 461.91333333333336,
+    "generations": 42727.456666666665,
+    "open_at_end": 24.323333333333334
+   }
+  },
+  "ratios": {
+   "castar_astar_exp": 1.0009555193289097,
+   "castar_astar_gen": 0.13730287142816336,
+   "jps_astar_exp": 0.032896928070641485,
+   "jps_astar_gen": 0.40591656310992835
+  },
+  "checks": {
+   "costs_optimal": true,
+   "ordering": true,
+   "castar_astar_exp": true,
+   "castar_astar_gen": true,
+   "jps_astar_exp": true,
+   "jps_astar_gen": true
+  },
+  "pass": true
+ },
+ "castar_vs_astar_high_g": {
+  "n": 300,
+  "mean_log_ratio": 0.08640897954024851,
+  "sd_log_ratio": 0.34656284964778333,
+  "below_cstar_equal": 300
+ },
+ "castar_vs_astar_low_g": {
+  "n": 300,
+  "mean_log_ratio": 0.03365716975905571,
+  "sd_log_ratio": 0.1401732627297351,
+  "below_cstar_equal": 300
+ },
+ "tie_effect_astar": {
+  "mean_log_ratio": 0.1477515952120036,
+  "sd": 0.370126822281005
+ },
+ "tie_effect_castar": {
+  "mean_log_ratio": 0.09499978543081081,
+  "sd": 0.2673792493803066
+ }
+}

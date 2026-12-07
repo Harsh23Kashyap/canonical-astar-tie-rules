@@ -1,0 +1,9 @@
+{
+ "slug": "canonical-astar-tie-rules",
+ "institution": "DigiPen Institute of Technology",
+ "area": "game AI: grid pathfinding with canonical orderings (A* and Canonical A*)",
+ "accent": "#5f9400",
+ "type_pairing": "Optima headings / Iowan Old Style text / Menlo figures and counts",
+ "archetype": "octile tile-sheet split: question and paper half on the left, case inspector with A* and Canonical A* expansion counts on the right",
+ "signature": "per-problem expansion ratio strip over path-length buckets, drawn on an octile grid with the 0.97 to 1.03 equivalence band shaded"
+}

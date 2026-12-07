@@ -1,0 +1,17 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T08:18:09+0530",
+ "files": {
+  "PROTOCOL.md": "b86cb9495abc72dcfaed86a9c168334ac7c386ef96273b9a5ba8ac031cab40c8",
+  "environment/pyproject.toml": "7c7e0e5b6f1094206238a58e9dea3e059de9d699df36359e3e81ed59f35ff8a7",
+  "environment/uv.lock": "5ea013fe2fcceb4021d4fe6b3b6db40bf6280ad479352f208dd6746bdd4411de",
+  "scripts/analyze.py": "1b5c9166df8d54a9f21910681a1c13ef798f577cb09fc2961dc72b7040022519",
+  "scripts/launch.py": "d9625503c71a4cc023a9117d7fee5f33b1b4464113da3a9b65d0322fb3f8336e",
+  "scripts/power.py": "25f789301dca459d6c104a736322489d0f297ac864aecdf0ad37ee9aec4c8908",
+  "scripts/run.py": "6adf495a75ea7a21344b27ed27d19cd01fc4899f5aa485337f910bb985a2e19d",
+  "scripts/summarize.py": "99fa2948f59c5cb399523e33912ee47f3e94452397b0f097c3296bf4cfbe7c4d",
+  "src/cohort.py": "1d46ee479584ab1fa88be049082564770c28a21574349435d68e3d046439b77a",
+  "src/gridsearch.py": "047b7a5c4dcd0013f76be4296a1ec052e984b420151ebaa068294f8327d3c0f5",
+  "tests/test_gridsearch.py": "4cdd6a49867e5e49bbd0e7d66af5080207eb3f4c5f8da27acc17f816af82ff22"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "paper": {
+  "title": "Canonical Orderings on Grids",
+  "version": "IJCAI 2016 proceedings, pages 683-688",
+  "url": "https://ijcai.org/proceedings/2016/0103.pdf",
+  "pdf_sha256": "57f0e4c0d6a4252f5ee0fe2d1a3fc8b46535006d7e7df9e7489b89ff8701a1e5"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "1.1 Search Assumptions",
+  "2 Best-First Search",
+  "2.1 Canonical Ordering",
+  "2.2 Decomposing Jump Point Search",
+  "2.3 Successor Function",
+  "2.4 Summary",
+  "3 Canonical Ordering Correctness",
+  "4.1 Canonical A*",
+  "5 Experiments",
+  "5.1 Optimal and Suboptimal Search",
+  "Table 1",
+  "6 Conclusions and Future Work"
+ ],
+ "sections_skimmed": [
+  "4.2 Bounded JPS",
+  "4.3 Canonical Dijkstra",
+  "4.4 Suboptimal Variants",
+  "5.2 BJPS",
+  "5.3 Single Source Shortest Path",
+  "5.4 Discussion and Related Work",
+  "References"
+ ],
+ "pages_total": 7,
+ "pages_read": 6,
+ "pages_skimmed": 1,
+ "figures_total": 7,
+ "figures_inspected": [
+  "Table 1 (page 6, rendered as image at 110 dpi)",
+  "Table 2 (page 6, same image)",
+  "Table 3 (page 6, same image)"
+ ],
+ "code": {
+  "repo": "https://github.com/nathansttt/hog2",
+  "commit": "af9d42d06827e5bd96d093c17e4d98b5e4f99e79",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "LICENSE.txt",
+    "lines": 21
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "HOG2 C++ search sources",
+   "reason": "reproduction is a fresh Python reimplementation from the paper's rules; C++ code path not read at express depth"
+  },
+  {
+   "path": "Table 1 time columns",
+   "reason": "wall-clock timing is implementation-dependent and out of scope"
+  }
+ ],
+ "open_questions": [
+  "Which Dragon Age: Origins scenario subset and bucket range Table 1 averages over is not stated (all scenarios assumed).",
+  "Diagonal corner-cutting rule used in the experiments is not stated in the paper; the Moving AI scenario optimal lengths assume no corner cutting.",
+  "Exact definition of a generation for A* (every neighbour checked, or only those pushed to open) needs the HOG2 code or an assumption.",
+  "Figures 1 to 4 were read from text extraction only, not inspected as images."
+ ]
+}

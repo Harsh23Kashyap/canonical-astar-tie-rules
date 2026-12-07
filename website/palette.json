@@ -1,0 +1,124 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on bg",
+   "fg": "#151a14",
+   "bg": "#f6f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on bg",
+   "fg": "#4a5247",
+   "bg": "#f6f5ef",
+   "kind": "text"
+  },
+  {
+   "name": "light accent marks on bg",
+   "fg": "#5f9400",
+   "bg": "#f6f5ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on bg",
+   "fg": "#7a8175",
+   "bg": "#f6f5ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on surface",
+   "fg": "#151a14",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on surface",
+   "fg": "#4a5247",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent marks on surface",
+   "fg": "#5f9400",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on surface",
+   "fg": "#7a8175",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on band",
+   "fg": "#151a14",
+   "bg": "#ecf1e1",
+   "kind": "text"
+  },
+  {
+   "name": "light accent dot on band",
+   "fg": "#5f9400",
+   "bg": "#ecf1e1",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on bg",
+   "fg": "#e9ece4",
+   "bg": "#121611",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on bg",
+   "fg": "#a9b0a3",
+   "bg": "#121611",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent marks on bg",
+   "fg": "#7cb518",
+   "bg": "#121611",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on bg",
+   "fg": "#6f776a",
+   "bg": "#121611",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on surface",
+   "fg": "#e9ece4",
+   "bg": "#1b2019",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on surface",
+   "fg": "#a9b0a3",
+   "bg": "#1b2019",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent marks on surface",
+   "fg": "#7cb518",
+   "bg": "#1b2019",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on surface",
+   "fg": "#6f776a",
+   "bg": "#1b2019",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on band",
+   "fg": "#e9ece4",
+   "bg": "#26301c",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent dot on band",
+   "fg": "#7cb518",
+   "bg": "#26301c",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Canonical A* against A*: expansion counts on Dragon Age maps</title>
+  <meta name="description" content="Does Canonical A* expand as many grid states as A*? A reimplementation on Dragon Age: Origins benchmark problems under two tie rules.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">An independent study of Canonical Orderings on Grids</p>
+    <h1>Does Canonical A* expand as many states as A*?</h1>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The file data.json did not arrive or was not valid, so no numbers are shown.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="sheet" aria-labelledby="q-head">
+        <div class="lead">
+          <h2 id="q-head">The question</h2>
+          <p>On an 8-way grid many shortest paths have the same length. A* explores all of them. Canonical A* only follows moves in one fixed order, diagonal moves before straight ones, which prunes duplicate paths. The paper claims this ordering still reaches every state by an optimal path, so Canonical A* should expand about as many states as A* while generating far fewer.</p>
+          <h3>Ties toward smaller g (our extension)</h3>
+          <p class="claim" data-claim="C1"></p>
+          <h3>Ties toward larger g (the paper's rule, our control)</h3>
+          <p class="claim" data-claim="C2"></p>
+        </div>
+        <section class="inspector" aria-labelledby="app-head">
+          <h2 id="app-head">Open one benchmark problem</h2>
+          <p class="hint">Pick a real problem from the evaluation set, or click a tile in the chart below. Each problem was solved by both algorithms under both tie rules.</p>
+          <label for="case">Problem (map, path-length bucket)</label>
+          <select id="case"></select>
+          <div id="case-view" aria-live="polite"></div>
+          <div class="actions">
+            <button id="export" type="button">Export this case</button>
+            <button id="play" type="button">Walk the longest problems</button>
+            <p id="playstate" class="quiet">stopped</p>
+          </div>
+        </section>
+      </section>
+
+      <section class="chart-block" aria-labelledby="chart-head">
+        <h2 id="chart-head">Every evaluation problem, one tie rule at a time</h2>
+        <div class="toggle" role="group" aria-label="Tie rule shown in the chart">
+          <button type="button" data-tie="low_g" aria-pressed="true">Ties toward smaller g</button>
+          <button type="button" data-tie="high_g" aria-pressed="false">Ties toward larger g</button>
+        </div>
+        <figure>
+          <div id="chart" class="chart"></div>
+          <figcaption id="chart-caption"></figcaption>
+        </figure>
+      </section>
+
+      <section class="halves" aria-labelledby="paper-head">
+        <h2 id="paper-head">The paper</h2>
+        <div class="stack-grid">
+          <div>
+            <h3>What it set out to do</h3>
+            <p>Sturtevant and Rabin define a canonical ordering of moves on grids and use it to explain Jump Point Search. They then run plain A* with that ordering (Canonical A*) and report, in Table 1, expansions and generations relative to A* on the Dragon Age: Origins maps.</p>
+          </div>
+          <div>
+            <h3>Its method in plain terms</h3>
+            <p>A state reached by a straight move continues only in that direction. A state reached by a diagonal move may continue on the same diagonal or along either of its two straight parts. Where an obstacle cuts this ordering off, a jump point restarts it. Paths that break the order are never generated, and the paper argues one shortest path to every state remains.</p>
+          </div>
+        </div>
+        <h3>What we reproduced, development slice</h3>
+        <p class="claim" data-claim="C7"></p>
+        <p>We rewrote A*, Canonical A* and Jump Point Search in Python, without the authors' code, using the benchmark's own scenario files and no corner cutting. The comparison with Table 1 for Canonical A* sits with the larger-g result above.</p>
+      </section>
+
+      <section class="halves" aria-labelledby="ours-head">
+        <h2 id="ours-head">Our extension</h2>
+        <p>The paper breaks ties toward larger g. We asked whether the parity holds when ties go the other way, toward smaller g, with an equivalence margin fixed before the run.</p>
+        <h3>Both tie rules: where the extra expansions sit</h3>
+        <p class="claim" data-claim="C3"></p>
+        <h3>Both tie rules: path costs</h3>
+        <p class="claim" data-claim="C4"></p>
+      </section>
+
+      <details>
+        <summary>Methods and limits</summary>
+        <ul>
+          <li>The ratio is mean Canonical A* expansions over mean A* expansions on the same problems, with an interval clustered by map.</li>
+          <li>The evaluation set is a seeded random sample from one map set, at weight 1, with no corner cutting and our own counters. Mazes, rooms, random maps and weighted search are not covered.</li>
+          <li>The paper does not state its corner-cutting rule or how it counts generations. We chose no corner cutting because the benchmark's optimal lengths assume it.</li>
+          <li>Both intervals exclude 1: in our code Canonical A* expands slightly more than A*. That is inside the margin, so the study reads it as parity.</li>
+          <li>We did not search later work on Canonical A* tie rules.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Evidence behind the numbers</summary>
+        <h3>Independent validator</h3>
+        <p class="claim" data-claim="C5"></p>
+        <h3>Clean rerun</h3>
+        <p class="claim" data-claim="C6"></p>
+        <p>The export from the inspector carries the data hash and the claim ids it rests on. The bundled checker compares every count in it with the raw result rows.</p>
+      </details>
+      <details>
+        <summary>Not done</summary>
+        <p class="claim" data-claim="C8"></p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>N. R. Sturtevant and S. Rabin, <a href="https://ijcai.org/proceedings/2016/0103.pdf">Canonical Orderings on Grids</a>, IJCAI 2016. Cited, not redistributed.</li>
+          <li>Moving AI grid benchmark, Dragon Age: Origins maps and scenarios, <a href="https://movingai.com/benchmarks/grids.html">movingai.com</a>, Open Data Commons Attribution License.</li>
+          <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Canonical Orderings on Grids (Sturtevant and Rabin); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

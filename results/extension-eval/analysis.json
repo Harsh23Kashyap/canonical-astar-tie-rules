@@ -1,0 +1,28 @@
+{
+ "high_g": {
+  "ratio": 1.0037872016296556,
+  "se_cluster_map": 0.0010539381896437028,
+  "ci95": [
+   1.001721482777954,
+   1.0058529204813573
+  ],
+  "n_problems": 300,
+  "n_maps": 99,
+  "decision": "equivalent",
+  "mechanism_below_cstar_equal": 300,
+  "costs_optimal": 900
+ },
+ "low_g": {
+  "ratio": 1.00254872417419,
+  "se_cluster_map": 0.000886489280235551,
+  "ci95": [
+   1.0008112051849283,
+   1.0042862431634516
+  ],
+  "n_problems": 300,
+  "n_maps": 99,
+  "decision": "equivalent",
+  "mechanism_below_cstar_equal": 300,
+  "costs_optimal": 900
+ }
+}

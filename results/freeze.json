@@ -1,0 +1,18 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T08:45:28+0530",
+ "files": {
+  "AMENDMENT-1.md": "70efb040dbf16cf90dbc587a844f9cf50e9c9eedc257f3dbc150dc2b49fbd857",
+  "PROTOCOL.md": "b86cb9495abc72dcfaed86a9c168334ac7c386ef96273b9a5ba8ac031cab40c8",
+  "environment/pyproject.toml": "7c7e0e5b6f1094206238a58e9dea3e059de9d699df36359e3e81ed59f35ff8a7",
+  "environment/uv.lock": "5ea013fe2fcceb4021d4fe6b3b6db40bf6280ad479352f208dd6746bdd4411de",
+  "scripts/analyze.py": "4cdc9e4d463b04ecba2fa4f9f29560852bee3e0fd8d591d364883570d8d2ff36",
+  "scripts/launch.py": "9bb83830e9f27ed2e8d6085e7e4c97b7c0df9f98b5031dbd0125f42c4a6e2fad",
+  "scripts/power.py": "25f789301dca459d6c104a736322489d0f297ac864aecdf0ad37ee9aec4c8908",
+  "scripts/run.py": "eaa98b721ff09688c0c2e1f8d1389dc3ea12fb51495a5042f8c1f1fa2cdc1f5f",
+  "scripts/summarize.py": "99fa2948f59c5cb399523e33912ee47f3e94452397b0f097c3296bf4cfbe7c4d",
+  "src/cohort.py": "ec7f33b1f64ff223525234003431389e1ea85bec790c5a080ddf388839e0b77a",
+  "src/gridsearch.py": "047b7a5c4dcd0013f76be4296a1ec052e984b420151ebaa068294f8327d3c0f5",
+  "tests/test_gridsearch.py": "4cdd6a49867e5e49bbd0e7d66af5080207eb3f4c5f8da27acc17f816af82ff22"
+ }
+}

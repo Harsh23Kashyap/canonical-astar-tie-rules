@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/canonical-astar-case-orz900d-map-6846.json"
+exit 0
+export check PASS orz900d.map#6846
+

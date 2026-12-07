@@ -1,0 +1,58 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked uv env (environment/.venv, Python 3.11.15, uv.lock sha256 5ea013fe..., no rebuild); env -i with PATH=/usr/bin:/bin, PYTHONHASHSEED=0, PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONPYCACHEPREFIX pointed at an empty directory so no existing .pyc was read",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env -i PATH=/usr/bin:/bin PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=./results/rerun-eval/.empty-pycache ./environment/.venv/bin/python -B ./scripts/run.py --cohort eval --size 300 --ties high_g,low_g --out results/rerun-eval"
+ ],
+ "methods_rerun": [
+  "astar (control)",
+  "castar",
+  "jps"
+ ],
+ "tie_rules": [
+  "high_g",
+  "low_g"
+ ],
+ "inputs": {
+  "results/extension-eval/rows.jsonl": "8336a266446602ba469acee7508fb915d7d98a7fb1d30ed96187cc6ac8e39300",
+  "results/rerun-eval/rows.jsonl": "8336a266446602ba469acee7508fb915d7d98a7fb1d30ed96187cc6ac8e39300"
+ },
+ "rows_byte_identical": true,
+ "compared": [
+  "rows.jsonl[*].id",
+  "rows.jsonl[*].map",
+  "rows.jsonl[*].bucket",
+  "rows.jsonl[*].optimal",
+  "rows.jsonl[*].algo",
+  "rows.jsonl[*].tie",
+  "rows.jsonl[*].expansions",
+  "rows.jsonl[*].generations",
+  "rows.jsonl[*].cost",
+  "rows.jsonl[*].open_at_end",
+  "rows.jsonl[*].expansions_below_cstar",
+  "high_g.ratio",
+  "high_g.se_cluster_map",
+  "high_g.ci95",
+  "low_g.ratio",
+  "low_g.se_cluster_map",
+  "low_g.ci95",
+  "*.decision",
+  "*.mechanism_below_cstar_equal",
+  "*.costs_optimal",
+  "*.n_problems",
+  "*.n_maps"
+ ],
+ "excluded_fields": [
+  "progress.jsonl seconds (timings)"
+ ],
+ "tolerances": {
+  "counts and row fields": "exact",
+  "ratios, SE, CI": 1e-12
+ },
+ "recomputed_from_rerun": {
+  "low_g_ratio": 1.00254872417419,
+  "high_g_ratio": 1.0037872016296556
+ },
+ "matched": true,
+ "differences": []
+}

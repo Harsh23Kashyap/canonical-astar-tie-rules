@@ -1,0 +1,15 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["canonical-orderings-prefs"],
+  "steps": [
+    {"name": "switch chart to larger-g ties", "actions": [{"click": "[data-tie=high_g]"}], "expect": [{"text": ["#chart-caption", "Ties toward larger g"]}, {"text": ["[data-tie=high_g]", "larger g"]}]},
+    {"name": "select a problem", "actions": [{"select": ["#case", {"index": 3}]}], "expect": [{"text": ["#case-view", "Canonical A\\* expansions"]}, {"text": ["#case-view", "minus A\\* expansions"]}]},
+    {"name": "open evidence", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details[open] .claim"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 6
+}

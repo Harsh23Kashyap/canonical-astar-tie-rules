@@ -1,0 +1,13 @@
+[project]
+name = "canonical-orderings-env"
+version = "0.1.0"
+description = "Pinned environment for the A*, CA* and JPS count reproduction on Dragon Age: Origins grids"
+requires-python = "==3.11.*"
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "pytest==8.4.2",
+]
+
+[tool.uv]
+package = false
